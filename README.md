@@ -1,6 +1,4 @@
 # Stock-GuardPro
-Technical documentation and development records for the Stock-GuardPro physical product
-# Stock-GuardPro
 
 ### Intelligent Shelf Monitoring & Inventory Awareness System
 
