@@ -1,26 +1,16 @@
 # Stock-GuardPro
 
-### Intelligent Shelf Monitoring & Inventory Awareness System
+### Weight-Based Shelf Monitoring & Inventory Awareness System
 
-## Overview
+Stock-GuardPro is a research-driven embedded systems project designed to monitor shelf-weight changes and translate stable measurements into structured inventory movement records.
 
-Stock-GuardPro is a research-driven embedded systems project exploring intelligent shelf-based inventory monitoring. It aims to detect physical stock changes, record inventory events and improve visibility into stock levels.
+Using load cells, an HX711 amplifier and an ESP32 development board, the system aims to classify stock additions, restocking, removals, empty-shelf conditions and capacity alerts. With registered products and calibrated unit-weight information, it can estimate item movements and support inventory reconciliation through chronological records and reporting.
 
-## Purpose
+**Current stage:** Problem definition, hardware identification and system architecture planning. Hardware integration and testing are not yet validated.
 
-The project explores how weight-based sensing and embedded processing can help businesses monitor inventory movements, identify shortages and investigate unexplained stock changes.
+**Identified hardware:** Four half-bridge load cells, one ESP32 development board and one HX711 amplifier module.
 
-## Current Development Status
-
-**Stage:** Problem definition, hardware identification and system architecture planning.
-
-**Identified hardware:** Four half-bridge load cells, one ESP32 development board and one HX711 amplifier. Integration is not yet validated.
-
-## Documentation
-
-This repository contains the project's technical research, system architecture, component records, budget, implementation records, testing evidence and deployment documentation.
-
-**Project:** An evolving Smart Sentinel Infrastructure (SSI) engineering project.
+**Project:** Smart Sentinel Infrastructure (SSI)
 
 *Making inventory movements more visible, traceable and understandable.*
 
