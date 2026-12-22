@@ -1,78 +1,35 @@
 
-# Stock-GuardPro — Budget, Procurement & Cost Tracking
+# Stock-GuardPro — Budget & Procurement
 
-## 1. Overview
+**Currency:** NGN
 
-This document tracks component prices, procurement, actual expenditure and additional development costs.
+## Component Procurement
 
-**Currency:** Nigerian Naira (NGN).
-
-**Current stage:** Retailer and price research. Purchasing is planned for the next purchasing period.
-
-## 2. Component Procurement
-
-| Component | Required Qty. | Acquired Qty. | Unit Price | Estimated Total |
+| Component | Required Qty. | Ordered | Unit Price | Estimated Total |
 |---|---:|---:|---:|---:|
-| Half-bridge load cells | 4 | 0 | Pending | Pending |
+| Half-bridge load cells | 4 | 1 | ₦2,500 | ₦10,000 |
 | ESP32 development board | 1 | 0 | Pending | Pending |
-| HX711 amplifier module | 1 | 0 | Pending | Pending |
+| HX711 amplifier | 1 | 1 | Pending | Pending |
 
-**Procurement status:** No purchases confirmed.
+*Load-cell price is user-reported; total is a provisional estimate.*
 
-## 3. Additional Costs
+## Supplier References
 
-| Expense | Status | Cost |
-|---|---|---:|
-| Battery cells | Under research | Pending |
-| BMS | Under research | Pending |
-| Power regulation and distribution | Under research | Pending |
-| Mechanical fabrication and mounting | Pending | Pending |
-| Wiring and connectors | Pending | Pending |
-| Other development expenses | To be identified | Pending |
+- [50 kg Load Cell — Konga](https://www.konga.com/product/load-cell-sensor-50kg-3954417)
+- [ESP32 Development Board — Konga](https://www.konga.com/product/arduino-esp32-type-c-development-board-wifi-bluetooth-6726201?cid=9448)
+- [HX711 Module — Konga](https://www.konga.com/product/hx711-load-cell-amplifier-module-3953322?cid=9448)
 
-## 4. Supplier and Price Records
+## Additional Expenses
 
-Prices will be checked against Nigerian retailers and shopping platforms.
-
-For each confirmed listing, record:
-
-- Product and exact model.
-- Supplier or retailer.
-- Product link.
-- Unit price and date checked.
-- Delivery or additional charges.
-
-Supplier references and prices have not yet been submitted.
-
-## 5. Financial Tracking
-
-The following will be tracked separately:
-
-- **Estimated cost:** Expected purchasing cost.
-- **Actual expenditure:** Amount actually paid.
-- **Outstanding procurement:** Items still required.
-- **Additional expenses:** Delivery, fabrication and other development costs.
-
-Estimated total = Required quantity × Estimated unit price.
-
-Actual expenditure = Purchased quantity × Actual unit price.
-
-Prices from listings must not be recorded as actual expenditure.
-
-## 6. Current Financial Summary
-
-| Record | Status |
+| Expense | Status |
 |---|---|
-| Identified electronic component types | 3 |
-| Identified electronic component units | 6 |
-| Verified prices | None |
-| Supplier references | Awaiting submission |
-| Confirmed purchases | None |
-| Actual expenditure | Not recorded |
-| Power-system budget | Pending |
-| Total project budget | Not established |
+| Battery cells and BMS | Under research |
+| Power distribution | Under research |
+| Mechanical materials | Pending |
+| Wiring and connectors | Pending |
 
-This document will be updated as prices are verified, purchases are made and additional costs become known.
+**Actual expenditure:** Awaiting payment evidence.
 
-**Project:** Stock-GuardPro | **Organisation:** Smart Sentinel Infrastructure (SSI)
+**Procurement stage:** Initial orders placed; further purchases planned.
 
+**Project:** Smart Sentinel Infrastructure (SSI)
