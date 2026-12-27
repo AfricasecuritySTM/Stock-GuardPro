@@ -20,7 +20,7 @@ To develop an embedded system that detects stock movement, records changes and p
 
 ### 4. Expected Outcome
 
-A functional prototype demonstrating weight-based inventory monitoring and timestamped stock-movement records.
+A functional prototype demonstrating weight-based inventory monitoring and timestamped stock-movement records for automated business bookkeeping value.
 
 ---
 
