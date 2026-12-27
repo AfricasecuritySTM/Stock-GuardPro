@@ -1,5 +1,27 @@
-Project Overview
+# Stock-GuardPro
 
-Stock-GuardPro is a research-driven embedded systems project designed to explore weight-based shelf monitoring for inventory awareness and accountability.
+## Project Overview & Purpose
 
-It uses load-cell sensing and embedded processing to detect physical stock changes, classify inventory events and maintain timestamped movement records for business owners.
+**Organisation:** Smart Sentinel Infrastructure (SSI)  
+**Category:** Embedded Systems | Inventory Monitoring  
+**Stage:** Prototype 1 — Research and Design
+
+### 1. Project Origin
+
+Stock-GuardPro originated from observing inventory-control challenges in retail and auto-spare-parts businesses, particularly difficulties tracking physical stock movements and unexplained shortages.
+
+### 2. Project Purpose
+
+The project explores a weight-based monitoring system that helps business owners observe and record physical inventory changes on designated platforms.
+
+### 3. Project Objective
+
+To develop an embedded system that detects stock movement, records changes and provides useful inventory information for business monitoring and accountability.
+
+### 4. Expected Outcome
+
+A functional prototype demonstrating weight-based inventory monitoring and timestamped stock-movement records.
+
+---
+
+*An evolving Smart Sentinel Infrastructure (SSI) project.*
