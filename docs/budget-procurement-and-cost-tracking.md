@@ -12,9 +12,9 @@
 
 ## Supplier References
 
-- [50 kg Load Cell — Konga](https://www.konga.com/product/load-cell-sensor-50kg-3954417)
-- [ESP32 Development Board — Konga](https://www.konga.com/product/arduino-esp32-type-c-development-board-wifi-bluetooth-6726201?cid=9448)
-- [HX711 Module — Konga](https://www.konga.com/product/hx711-load-cell-amplifier-module-3953322?cid=9448)
+- [https://www.konga.com/product/arduino-50kg-body-load-cell-weighing-sensor-5396101?cid=9448)
+- [https://www.konga.com/product/arduino-esp-32-wifi-bluetooth-development-board-4915128)
+- [https://www.konga.com/product/arduino-dual-channel-hx711-weighing-module-5396104)
 
 ## Additional Expenses 
 
@@ -22,7 +22,6 @@
 |---|---|
 | Battery cells and BMS | Under research |
 | Power distribution | Under research |
-| Mechanical materials | Pending |
 | Wiring and connectors | Pending |
 
 **Actual expenditure:** Awaiting payment receipt.
