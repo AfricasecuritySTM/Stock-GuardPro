@@ -7,9 +7,9 @@
 
 | Component | Required Qty. | Ordered | Unit Price | Estimated Total |
 |---|---:|---:|---:|---:|
-| Half-bridge load cells | 4 | 1 | ₦2,500 | ₦10,000 |
-| ESP32 development board | 1 | 0 | Pending | Pending |
-| HX711 amplifier | 1 | 1 | Pending | Pending |
+| Half-bridge load cells | 4 | 4 | ₦2,700 | ₦10,800 |
+| ESP32 development board | 1 | 1 | 9500 | Pending |
+| HX711 amplifier | 1 | 1 | 1 | 1850 |
 
 *Load-cell price is user-reported; total is a provisional estimate.*
 
