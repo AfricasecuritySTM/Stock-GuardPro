@@ -1,6 +1,6 @@
 # Stock-GuardPro — Budget & Procurement
 
-**Currency:** NGN
+**Currency:** NGN-39,240) SSI Budget On Stock-Guard-Pro Current Stage. 
 
 ## Component Procurement
 
@@ -11,18 +11,9 @@
 | HX711 amplifier | 1 | 1 | 1850 | 1850 |
 
 ## Supplier References
-
 - [https://www.konga.com/product/arduino-50kg-body-load-cell-weighing-sensor-5396101?cid=9448)
 - [https://www.konga.com/product/arduino-esp-32-wifi-bluetooth-development-board-4915128)
 - [https://www.konga.com/product/arduino-dual-channel-hx711-weighing-module-5396104)
-
-## Additional Expenses 
-
-| Expense | Status |
-|---|---|
-| Battery cells and BMS | Under research |
-| Power distribution | Under research |
-| Wiring and connectors | Pending |
 
 **Actual expenditure:** Awaiting payment receipt.
 
