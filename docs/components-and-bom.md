@@ -17,6 +17,6 @@ Four load-cell positions beneath a flat shelf platform. Mechanical arrangement d
 **Power system:** Under research — battery cells, BMS and power distribution.
 
 ## Pending Verification
-**Power system component,** **Energy systematically allocating SSI enclosed devices and charge**
+**Power system component,** **Energy systematically allocating SSI enclosed devices for recharge**
 
 **Project:** Smart Sentinel Infrastructure (SSI)
