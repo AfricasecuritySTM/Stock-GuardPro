@@ -1,6 +1,6 @@
 # Stock-GuardPro — Budget & Procurement
 
-**Currency:** NGN-39,240) SSI Budget On Stock-Guard-Pro Current Stage. 
+**SSI Budget On Stock-Guard-Pro Current Stage:** NGN-39,240 
 
 **Actual expenditure:** Awaiting payment receipt.
 
